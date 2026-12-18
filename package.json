@@ -1,5 +1,5 @@
 {
-  "name": "astromakase",
+  "name": "astromakase-base-starter",
   "description": "",
   "keywords": [],
   "type": "module",
@@ -20,24 +20,32 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/mdx": "^8.2.0",
     "@astrojs/node": "^11.2.1",
+    "@astrojs/solid-js": "^8.0.1",
+    "@backstro/email": "^0.0.2",
     "@libsql/client": "^0.18.0",
+    "@scalar/astro": "^0.4.51",
     "@shiftescape/astro-env-inspector": "^0.1.2",
     "@shiftescape/astro-toolbar-routes": "^0.1.2",
+    "@solidjs/web": "^2.0.5",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.2",
+    "astro-global": "^2.1.1",
     "better-auth": "^1.7.30",
     "class-variance-authority": "^0.7.1",
     "db0": "^0.4.2",
     "dotenv": "^18.0.10",
-    "drizzle-orm": "^1.0.0-rc.6",
+    "drizzle-orm": "^0.45.4",
     "files-sdk": "^3.2.2",
+    "solid-js": "^2.0.5",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "unstorage": "^2.0.0-beta.0"
   },
   "devDependencies": {
-    "drizzle-kit": "^1.0.0-rc.6",
+    "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.16"
   }
 }

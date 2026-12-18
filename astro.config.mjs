@@ -9,6 +9,10 @@ import envInspector from '@shiftescape/astro-env-inspector';
 
 import node from '@astrojs/node';
 
+import mdx from '@astrojs/mdx';
+
+import solidJs from '@astrojs/solid-js';
+
 // https://astro.build/config
 export default defineConfig({
   srcDir: './src',
@@ -37,10 +41,7 @@ export default defineConfig({
     enabled: true,
     placement: 'bottom-right'
   },
-  integrations: [
-    toolbarRoutes(),
-    envInspector()
-  ],
+  integrations: [toolbarRoutes(), envInspector(), mdx(), solidJs()],
   vite: {
     plugins: [
       tailwindcss()
