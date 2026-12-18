@@ -1,4 +1,4 @@
-# Astro Starter Kit: Minimal
+# Astro Starter Kit: Astromakase
 
 ```sh
 bun create astro@latest -- --template minimal
