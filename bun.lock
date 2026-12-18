@@ -5,7 +5,10 @@
     "": {
       "name": "astromakase",
       "dependencies": {
+        "@astrojs/node": "^11.2.1",
         "@libsql/client": "^0.18.0",
+        "@shiftescape/astro-env-inspector": "^0.1.2",
+        "@shiftescape/astro-toolbar-routes": "^0.1.2",
         "@tailwindcss/vite": "^4.3.5",
         "astro": "^7.5.2",
         "better-auth": "^1.7.30",
@@ -52,6 +55,8 @@
     "@astrojs/internal-helpers": ["@astrojs/internal-helpers@0.14.0", "", { "dependencies": { "@types/hast": "^3.0.5", "@types/mdast": "^4.0.4", "picomatch": "^4.0.7", "retext-smartypants": "^6.2.0", "shiki": "^4.6.0", "smol-toml": "^1.9.1", "unified": "^11.0.5", "yaml": "^2.9.1" } }, "sha512-dI8WAjgANroxzmKlAXR33I5TC4vQHy9cwEVvLX92skUE5R8319v/5s2w09dzs/9gF/ygBIixQtycGuLZlqYy2A=="],
 
     "@astrojs/markdown-satteri": ["@astrojs/markdown-satteri@0.5.0", "", { "dependencies": { "@astrojs/internal-helpers": "^0.14.0", "@astrojs/prism": "^4.1.2", "github-slugger": "^2.0.0", "satteri": "^0.11.7" } }, "sha512-8uLrQ2oQABeQRyX12y3nGNhcsKb8VTw6y82v3WA4M/AD6yRYrs1eDako7DpTKS0V1Vi4MfC4SwTxQEhBsOCmbQ=="],
+
+    "@astrojs/node": ["@astrojs/node@11.2.1", "", { "dependencies": { "@astrojs/internal-helpers": "^0.14.0", "send": "^1.2.1" }, "peerDependencies": { "astro": "^7.5.0" } }, "sha512-RFF+GlaQOzCjaGSXYa/xqhoY38i/Cauqnvwm5yNk6lPxCoArvQAfPkfi4mNcvxKBqOf/VUMBDOG3NspT4+6E5A=="],
 
     "@astrojs/prism": ["@astrojs/prism@4.1.2", "", { "dependencies": { "prismjs": "^1.30.0" } }, "sha512-jMrUEpFDarDO1KWPvVc9eSa8DSfwBlwEOHwX+8zvZQpiqXRGDxFnOXHsYqV6DP7w+0qIgTr98gS1GdQlm8ypWg=="],
 
@@ -312,6 +317,10 @@
     "@rolldown/binding-win32-x64-msvc": ["@rolldown/binding-win32-x64-msvc@1.5.1", "", { "os": "win32", "cpu": "x64" }, "sha512-I2xXFSIQL7tWyHfSSlDvzPH/wi9dF4vUNtMjKwQHQxCenDcRKeOjPNquunqPk6hbHDMkMp5nsz3laQ6WXU0Kig=="],
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.2", "", {}, "sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA=="],
+
+    "@shiftescape/astro-env-inspector": ["@shiftescape/astro-env-inspector@0.1.2", "", { "peerDependencies": { "astro": "^4.0.0 || ^5.0.0 || ^6.0.0" } }, "sha512-CXJvyF66wm2xRPto4t0l1ESqNOmKDUNq3adyzY5vcbtEldgr9aBtB2cMlQ6HymRlkR2sKRfcC4FwWhLo3L9zUQ=="],
+
+    "@shiftescape/astro-toolbar-routes": ["@shiftescape/astro-toolbar-routes@0.1.2", "", { "peerDependencies": { "astro": "^4.0.0 || ^5.0.0 || ^6.0.0" } }, "sha512-r3kXGWODSlf3HTW0QOC45hVnPfB60VSUWLoQzDyLQDP68HReA8xVZPqgaGyMOrdRELz8W0rF6QwzQziEY6PaXw=="],
 
     "@shikijs/core": ["@shikijs/core@4.6.1", "", { "dependencies": { "@shikijs/primitive": "4.6.1", "@shikijs/types": "4.6.1", "@shikijs/vscode-textmate": "^10.1.0", "@types/hast": "^3.0.5", "hast-util-to-html": "^9.0.6" } }, "sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig=="],
 

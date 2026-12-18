@@ -20,7 +20,10 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/node": "^11.2.1",
     "@libsql/client": "^0.18.0",
+    "@shiftescape/astro-env-inspector": "^0.1.2",
+    "@shiftescape/astro-toolbar-routes": "^0.1.2",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.2",
     "better-auth": "^1.7.30",
